@@ -6,6 +6,8 @@ import { motion } from "framer-motion";
 import { Lock, Zap, Brain, ArrowRight, Layers, Eye, Activity } from "lucide-react";
 import Link from "next/link";
 import { PRO_TRIAL_DAYS } from "@/data/pro-pricing";
+import { getPaywallCopy } from "@/data/type-paywall-copy";
+import { useProfile } from "@/hooks/useProfile";
 
 const UNLOCK_KEY = "psyche-cognitive-unlocked";
 const UNLOCK_COST = 300;
@@ -23,6 +25,7 @@ interface Props {
 
 export default function CognitivePremiumGate({ children }: Props) {
   const router = useRouter();
+  const { profile } = useProfile();
   const [unlocked, setUnlocked] = useState<boolean | null>(null);
   const [tokenBalance, setTokenBalance] = useState(0);
   const [spending, setSpending] = useState(false);
@@ -77,6 +80,9 @@ export default function CognitivePremiumGate({ children }: Props) {
 
   // Paywall
   const canAfford = tokenBalance >= UNLOCK_COST;
+  const typePitch = profile.enneagramType
+    ? getPaywallCopy(profile.enneagramType).proBenefit
+    : null;
 
   return (
     <div className="min-h-screen relative overflow-hidden" style={{ background: "#0f0a1e" }}>
@@ -213,6 +219,18 @@ export default function CognitivePremiumGate({ children }: Props) {
               judge it against. Pro sits beside the token cost so the 300-token
               spend is read as the narrow option, and the trial-framed CTA
               reverses risk. Routes to /pricing — /store is tokens only. */}
+          {/* The Pro option is the one place this gate can speak in the
+              user's own motivation. A Five reads the locked section as missing
+              source material, a Three as an unfinished profile; the generic
+              "unlock everything" line was speaking to neither. Mirrors the
+              PostLessonUpgradeBanner pattern. */}
+          {typePitch && (
+            <p className="text-xs leading-relaxed text-center mt-5 mb-1"
+              style={{ color: "rgba(196,181,253,0.7)" }}>
+              {typePitch}
+            </p>
+          )}
+
           <Link
             href="/pricing?from=cognitive_gate"
             className="block w-full text-center py-3 rounded-2xl text-sm font-semibold transition-all mt-3"
