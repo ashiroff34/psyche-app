@@ -48,3 +48,22 @@ The task calls for AskUserQuestion before implementing. That tool is not availab
 - [Trustpilot: Truity reviews](https://uk.trustpilot.com/review/truity.com?page=3)
 - [OneSignal: rethinking retention for 2026](https://onesignal.com/blog/how-leading-mobile-teams-are-rethinking-retention-for-2026/)
 - [Userpilot: mobile app retention benchmarks](https://userpilot.com/blog/mobile-app-retention/)
+
+---
+
+## Addendum: second pass, same day (covers Calm, BetterUp, Enneagram Institute)
+
+The first pass skipped three of the eight listed competitors. This pass covered them and rechecked the open gaps. **No new gaps found. No code changed.**
+
+| Competitor | Tactic | Thyself status |
+|---|---|---|
+| Calm | Asked new users to set a daily reminder; that cohort retained about 3x better (Amplitude case study) | At parity: onboarding step 10 (implementation intention) plus `src/components/daily/ReminderPrompt.tsx` and the hub reminder card fixed on 09-13 (Gap 9) |
+| BetterUp | Fall 2026 platform release pairs human coaches with automated coaching between sessions | Not adoptable: the "never label anything AI" rule and the no-new-features rule both apply. The closest fit, check-ins between sessions, is already tracked as Gap 10 |
+| Enneagram Institute | Paid Zoom workshops by theme (Relationships, Three Instincts, Journey of Growth/Levels) | Content parity: the SEO hubs for relationships, subtypes and growth already cover these themes. Live cohorts are a services business and out of scope |
+
+**Open gaps rechecked on 2026-11-29 (all still open):**
+- Gap 11: `src/app/profile/page.tsx:2170` still offers "Lifetime Pro unlock", and line 2227 still says "Leaderboard coming soon"
+- Gap 6: `src/app/api/cron/send-drips/route.ts:174` still skips subscribers when `enneagramType` is missing
+- Gap 7: `motivations` is written only at `src/app/onboarding/page.tsx:728` and read nowhere
+
+**Sources:** [Amplitude: Calm case study](https://www.amplitude.com/case-studies/calm), [Mack Collier: how Calm tripled retention by asking](https://mackcollier.substack.com/p/how-calm-tripled-retention-by-asking), [BetterUp Fall 2026 platform release](https://www.betterup.com/platform-releases/fall-2026), [Enneagram Institute authorized workshops](https://www.enneagraminstitute.com/workshops)
