@@ -39,3 +39,7 @@ None. No hook gaps were found, so nothing was implemented and no question was ra
 ## Recheck — later run, same day
 
 No `src/` commits since `8f7d770`; the same eight uncommitted `src/` changes remain untouched. All six anchors re-grepped and present (`StreakCard.tsx:38`, `useStreakWarning` in 7 files, `variable-rewards.ts`, `buildPersonalizedNotification` at `settings/page.tsx:459`, `ProgressHeatmap` in `HubView.tsx:113`, `page.tsx:287`, `onboarding/page.tsx:250/402`). `TypeIdentityCard.tsx` still has no `track(`/`share_card` call, so the onboarding share analytics gap stands. Result unchanged: 0 hook gaps, no code changed.
+
+## Recheck — third run, same day
+
+No `src/` commits since `effec33` (last `src/` commit is dated 2026-10-09). The same eight uncommitted `src/` changes are still in the tree and were not touched. All six anchors were grepped again and are present: `StreakCard.tsx:38` (`atRisk`), `useStreakWarning` called at `StreakCard.tsx:43`, `Navigation.tsx:469` and `app/page.tsx:690` (the unrendered `DashboardScreen`), `StreakSaver` in `HubView.tsx:422/429`, `variable-rewards.ts`, `buildPersonalizedNotification` at `settings/page.tsx:454`, `ProgressHeatmap` at `HubView.tsx:113`, `page.tsx:287`, and `onboarding/page.tsx:250/402`. Correction to the earlier recheck: "7 files" counted lines, not files. There are 3 call sites plus the hook. `TypeIdentityCard.tsx` still has 0 `track(`/`share_card` calls, so the onboarding share analytics gap is still open. Result unchanged: 0 hook gaps, no code changed.
