@@ -24,3 +24,7 @@ Automated pass. No code was changed. Nothing in `src/` has been committed since 
 ## Why nothing was implemented
 
 This was an unattended scheduled run, so no one could pick a gap to fix. Items 1 and 4 are new backend or pricing surface, which the no-new-features rule leaves to the founder.
+
+## Recheck — afternoon pass
+
+No `src/` commits since the morning pass. `npx tsc --noEmit` still passes. There's still no billing-portal or cancel code in `src/`. `PRO_TRIAL_DAYS = 7` is unchanged, and there's still no lifetime tier. The only CTA match is the `/store` intro ("go Pro for the Jungian depth tools..."), which is token-store copy and ends in a benefit, so it's fine. The ranked list above is unchanged, and nothing was implemented because this was an unattended run.
