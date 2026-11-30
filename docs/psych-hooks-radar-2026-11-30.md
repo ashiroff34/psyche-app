@@ -35,3 +35,7 @@ Checked and cleared: `useStreakWarning` is called from both `StreakCard.tsx:43` 
 ## Actions taken
 
 None. No hook gaps were found, so nothing was implemented and no question was raised.
+
+## Recheck — later run, same day
+
+No `src/` commits since `8f7d770`; the same eight uncommitted `src/` changes remain untouched. All six anchors re-grepped and present (`StreakCard.tsx:38`, `useStreakWarning` in 7 files, `variable-rewards.ts`, `buildPersonalizedNotification` at `settings/page.tsx:459`, `ProgressHeatmap` in `HubView.tsx:113`, `page.tsx:287`, `onboarding/page.tsx:250/402`). `TypeIdentityCard.tsx` still has no `track(`/`share_card` call, so the onboarding share analytics gap stands. Result unchanged: 0 hook gaps, no code changed.
