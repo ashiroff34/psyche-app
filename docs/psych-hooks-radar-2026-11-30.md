@@ -1,0 +1,37 @@
+# Behavioral Hooks Radar — 2026-11-30
+
+Scheduled run with no one at the keyboard. This is a report only. No app code was changed.
+
+**Result: 0 gaps. All six hooks are still wired.**
+
+## Repo state
+
+No commits have touched `src/` since the 2026-11-29 pass. The last one is still `effec33`. The same eight uncommitted `src/` changes are in the working tree (founder work in progress), and this run left them alone.
+
+## Hook anchors (re-verified against the working tree today)
+
+| Hook | Status | Anchor |
+|---|---|---|
+| 1. Loss aversion | WIRED | `src/components/streak/StreakCard.tsx:38` (`atRisk` after 6pm), `Navigation.tsx:469` (`useStreakWarning`), `HubView.tsx:422/429` (`StreakSaver` modal) |
+| 2. Variable reward | WIRED | `src/lib/variable-rewards.ts`, `LuckyDropToast.tsx`, `TokenDropOverlay.tsx`, `QuizFullscreen.tsx`, `daily/page.tsx` (golden question) |
+| 3. Identity reinforcement | WIRED | `buildPersonalizedNotification` in `ReminderPrompt.tsx:70`, `settings/page.tsx:459/482`, `onboarding/page.tsx:1184` |
+| 4. Progress illusion | WIRED | `ProgressHeatmap` in `HubView`, XP progress, daily completion percentage, token counter |
+| 5. Social proof | WIRED (thin) | `src/app/page.tsx:287` shows "Thousands of people mapping their psyche" (static copy) |
+| 6. Endowed progress | WIRED | `onboarding/page.tsx:250/402` ("Achievement Unlocked" card after the type reveal) |
+
+## New confirmed finding (analytics, not a hook gap)
+
+Yesterday's open question is now answered: the uncommitted onboarding share card fires no share event. `src/app/onboarding/page.tsx:395` renders `TypeIdentityCard`, and `src/components/TypeIdentityCard.tsx` contains no `share_card` event and no `track(` call. If it ships as is, onboarding shares will not reach the `share_card_*_post_result` viral-coefficient cohort. **Fix before shipping:** fire `share_card_onboarding_post_result` from the card's share handler (or pass in an `onShare` callback that does). This change touches the founder's uncommitted file, so it is left for her to make.
+
+Checked and cleared: `useStreakWarning` is called from both `StreakCard.tsx:43` and `Navigation.tsx:469`. That is safe, because the scheduler limits the warning to once per calendar day (`src/hooks/useStreakWarning.ts:18-19`).
+
+## Open follow-ups (carried over)
+
+- `DashboardScreen` in `src/app/page.tsx` (calls `useStreakWarning` at `:690`) is still never rendered. Decide whether to delete it or ship it.
+- Social proof is still static copy. Swap in a live count only once PostHog aggregates can back it. A fabricated number would be a diligence liability.
+- Compare D7 retention for `reminder_set_from_hub` with `scheduled: true` against `scheduled: false`.
+- The `week_2_retained` and `share_card_*_post_result` cohorts still need founder sign-off.
+
+## Actions taken
+
+None. No hook gaps were found, so nothing was implemented and no question was raised.
