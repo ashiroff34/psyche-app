@@ -51,3 +51,7 @@ No `src/` commits since `effec33` (2026-10-09). The same eight uncommitted `src/
 ## Recheck — 2026-12-01, second run
 
 No `src/` commits since `effec33` (2026-10-09). The same eight uncommitted `src/` changes remain and were not touched. All six anchors re-grepped and present (`atRisk` in `StreakCard.tsx`, `useStreakWarning` in 4 files, `StreakSaver` in 2, `variable-rewards.ts`, `buildPersonalizedNotification` in 4, `ProgressHeatmap` in 2, home page social proof copy, onboarding "Achievement Unlocked"). `TypeIdentityCard.tsx` still has 0 `track(`/`share_card` calls, so the onboarding share analytics gap is still open. Result unchanged: 0 hook gaps, no code changed.
+
+## Recheck — 2026-12-01, third run
+
+No `src/` commits since `effec33` (2026-10-09). The same eight uncommitted `src/` changes remain and were not touched. All six anchors re-grepped and present (`atRisk` in `StreakCard.tsx`, `useStreakWarning` in 4 files, `StreakSaver` in `StreakSaver.tsx`, `HubView.tsx` and `capacitor-notifications.ts`, `variable-rewards.ts`, `buildPersonalizedNotification` in 4 files, `ProgressHeatmap` in 2, home page social proof copy, onboarding "Achievement Unlocked"). `TypeIdentityCard.tsx` still has 0 `track(`/`share_card` calls, so the onboarding share analytics gap is still open. Result unchanged: 0 hook gaps, no code changed.
