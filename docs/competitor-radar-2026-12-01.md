@@ -37,3 +37,12 @@ Recommended order is unchanged: 11A, then 6, then 7.
 - [Adapty: State of Onboarding 2026](https://adapty.io/blog/app-growth-strategies/)
 - [RevenueCat: Celebs retention case](https://www.revenuecat.com/blog/growth/celebs-ai-app-retention)
 - [Userpilot: app retention strategies](https://userpilot.com/blog/app-retention-strategies/)
+
+## Second recheck (later 2026-12-01)
+
+- No new dated competitor change found. The only signal was Duolingo's "Explain My Answer" (an AI feedback tool, rolling out to all learners). Thyself is already at parity: every quiz answer explains why it is right or wrong, as the CLAUDE.md learning rules require. Not adopted.
+- Gap 11 still open: `src/app/profile/page.tsx:2170` ("Lifetime Pro unlock"), `:2227` ("Leaderboard coming soon").
+- Gap 6 still open: `src/app/api/cron/send-drips/route.ts:174` skips contacts with no Enneagram type.
+- Gap 7 unchanged (not re-verified this pass).
+
+Sources: [Duolingo product highlights](https://blog.duolingo.com/product-highlights/), [EdTech Innovation Hub: Explain My Answer](https://www.edtechinnovationhub.com/news/duolingo-to-offer-all-users-ai-powered-feedback-tool-explain-my-answer-starting-in-the-new-year)
