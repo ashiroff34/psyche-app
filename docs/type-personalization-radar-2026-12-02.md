@@ -22,3 +22,10 @@ Rechecked this pass:
 ## Not done this pass
 
 This run was unattended, so the founder could not pick a layer. No code was changed.
+
+## Recheck (afternoon)
+
+Still no commits to `src/` since `effec33`. Uncommitted `src/` diff unchanged (8 files, +289/-725).
+Type references still present: `daily/page.tsx` (28), `growth/page.tsx` (7), `pricing/page.tsx` (2),
+`CognitivePremiumGate.tsx:84` (`getPaywallCopy`). `RetestPrompt.tsx` still has 0. Verdict and the
+3 remaining generic surfaces are unchanged. No code changed (unattended run).
