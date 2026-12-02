@@ -24,3 +24,15 @@ Scheduled sweep of retention hooks. Compared against `docs/engagement-radar-2026
 1. Set `NEXT_PUBLIC_POSTHOG_KEY` in `.env.local` and Vercel production.
 2. Review and commit the pending analytics diff.
 3. Fix the Stripe `subscription.deleted` handler so cancellations remove Pro access.
+
+## Recheck (later run, 2026-12-02)
+
+No `src/` commits since `2a89cad`. Spot-verified the evidence behind each verdict; all 8 hold:
+
+- `NEXT_PUBLIC_POSTHOG_KEY=` still empty in `.env.local` (item 6)
+- `analytics.assessmentComplete()` still has 0 call sites (item 6)
+- `src/app/api/webhook/route.ts:77` `TODO: Revoke Pro access` still present (item 4)
+- `@capacitor/push-notifications` is in `package.json:30` but has 0 imports in `src/` (item 3)
+- `@/lib/streak` still has 0 importers; `StreakCard` still rendered in `HubView.tsx` (item 1)
+
+Still 0 strict 🔴 items, so the user question step did not run.
