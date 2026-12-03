@@ -17,3 +17,9 @@ The ranked open list in `docs/conversion-radar-2026-11-30.md` is unchanged:
 5. Small items carried over from earlier passes.
 
 Nothing was implemented because this was an unattended run and every open item needs a founder decision.
+
+## Recheck (second pass, same day)
+
+- Still no `src/` commits since 2026-10-09; no working-tree file in `src/` was modified after 2026-10-09.
+- Correction to the count above: the full uncommitted `src/` diff is 8 files, +289/−725. The 3 files not counted earlier are `onboarding/page.tsx` (styling only, no paywall or trial changes), `lib/date-utils.ts`, and the deleted `personality/[mbti]-enneagram-[type]/page.tsx` (the route replaced by `personality/[slug]`). None of them changes conversion behaviour.
+- Ranked open list unchanged. All items still need a founder decision; nothing implemented.
