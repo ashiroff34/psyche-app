@@ -23,3 +23,11 @@ Rechecked this pass:
 ## Not done this pass
 
 Unattended run, so the founder could not pick a layer. No code changed.
+
+## Recheck (second pass, 2026-12-03)
+
+No `src/` commits since the pass above, and the uncommitted diff is still 8 files, +289/-725.
+All 6 layers are still personalized. `CognitivePremiumGate.tsx:84` and onboarding `reveal.welcome`
+haven't changed. `RetestPrompt.tsx` and `StreakFreezeShop.tsx` still have 0 type references.
+The count differences in growth (9) and pricing (3) come from a wider grep pattern that also
+matches the imports. The code itself didn't change. No code changed this pass.
