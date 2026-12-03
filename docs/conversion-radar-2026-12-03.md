@@ -1,0 +1,19 @@
+# Conversion Radar — 2026-12-03
+
+Automated pass. No code was changed.
+
+- No `src/` commits since `effec33` (2026-10-09).
+- The uncommitted trial-end-date edits are unchanged: 5 files, +163/−12 (pricing, pro-pricing, store/success, verify-purchase, analytics).
+- `PRO_TRIAL_DAYS = 7` (`src/data/pro-pricing.ts:26`) is unchanged and already the length the research favours.
+- There is still no lifetime tier in `pro-pricing.ts`.
+- There is still no cancel, billing-portal or "pause instead" code in `src/`.
+- `npx tsc --noEmit` was not rerun because `src/` has not changed since the 2026-12-01 pass, where it passed.
+
+The ranked open list in `docs/conversion-radar-2026-11-30.md` is unchanged:
+1. A cancel or manage-subscription path with a "pause instead" or "here's what you'll lose" screen. Principle: loss aversion at the point of churn. Needs a founder decision.
+2. Commit the uncommitted trial-end-date work. This is the founder's own work, so it was left alone.
+3. Quantified social proof, once real user numbers exist. It must not be invented.
+4. A lifetime tier ($149.99) as the price anchor. Principle: anchoring. Needs a founder decision.
+5. Small items carried over from earlier passes.
+
+Nothing was implemented because this was an unattended run and every open item needs a founder decision.
