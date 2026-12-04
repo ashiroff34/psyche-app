@@ -32,3 +32,14 @@ Recommended order is unchanged: 11A, then 6, then 7.
 - [Calm: Shift](https://www.calm.com/blog/shift)
 - [T3: Headspace for Apple Watch](https://t3.com/home-living/wellness/your-apple-watch-just-got-a-new-version-of-headspace-this-is-the-feature-im-excited-about)
 - [App Store: TrueYou](https://apps.apple.com/us/app/trueyou/id1637712857)
+
+## Second recheck (later 2026-12-03)
+
+- **No new dated competitor changes.** Searches for Duolingo, 16Personalities, Truity and Headspace changes in December 2026 found nothing new. The only results were items already logged: Duolingo's Explain My Answer and Speaking Adventures, and TrueYou's Sage coach.
+- **Correction to Gap 7: it is closed, not open.** `src/components/EngagementNudge.tsx:71` reads `profile.motivations`, and it is mounted in `src/app/layout.tsx`. It shipped in commit 02946e5 (2026-09-04, "goal-based nudge segmentation inspired by Noom"). The 11-29 claim that motivations are "read nowhere" came from a grep that missed this file, and the 12-01 and 12-03 passes repeated it without re-checking.
+- **Gap 11 still open:** `src/app/profile/page.tsx:2170` ("Lifetime Pro unlock") and `:2227` ("Leaderboard coming soon").
+- **Gap 6 still open:** `src/app/api/cron/send-drips/route.ts:174` skips contacts with no Enneagram type.
+
+Recommended order is now 11A, then 6. Both still need Arianna's decision.
+
+Sources: [Duolingo product highlights](https://blog.duolingo.com/product-highlights/), [EdTech Innovation Hub: Explain My Answer](https://www.edtechinnovationhub.com/news/duolingo-to-offer-all-users-ai-powered-feedback-tool-explain-my-answer-starting-in-the-new-year), [Yahoo Finance: Duolingo Q4 earnings call](https://finance.yahoo.com/news/duolingo-q4-earnings-call-highlights-041400802.html), [App Store: TrueYou](https://apps.apple.com/us/app/trueyou/id1637712857)
