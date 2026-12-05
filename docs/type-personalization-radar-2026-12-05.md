@@ -27,3 +27,10 @@ Rechecked this pass:
 ## Not done this pass
 
 Unattended run, so the founder could not pick a layer. No code changed.
+
+## Recheck (second pass, 2026-12-05)
+
+No `src/` commits since the first pass. Counts are the same: daily 28, growth 7, pricing 2,
+RetestPrompt 0, StreakFreezeShop 0. `CognitivePremiumGate.tsx:84` and `onboarding/page.tsx:357` are
+still in place, and the uncommitted `src/` diff is still 8 files, +289/-725. The same 3 generic
+surfaces remain. No code changed (unattended run).
