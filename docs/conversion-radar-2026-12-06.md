@@ -17,3 +17,7 @@ Ranked open list (from `docs/conversion-radar-2026-11-30.md`) unchanged:
 5. Small carried-over items.
 
 Nothing implemented: unattended run, every open item needs a founder decision.
+
+## Recheck — later run, same day
+
+No `src/` commits since the 04:47 pass. Uncommitted founder work still untouched. Ranked list unchanged; nothing implemented (every open item needs a founder decision).
