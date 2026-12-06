@@ -20,3 +20,7 @@ Totals: 0 strict 🔴 items, so the "ask which gap to fix" step was skipped. 6 �
 1. Set `NEXT_PUBLIC_POSTHOG_KEY` locally and in Vercel production.
 2. Wire the `analytics.assessmentComplete()` call sites and commit the pending 8-file `src/` diff.
 3. Fix the Stripe `subscription.deleted` revoke handler (`webhook/route.ts:77`).
+
+## Recheck (later run, 2026-12-06)
+
+Nothing changed. All 8 items were checked again. The last `src/` commit is still `effec33` (2026-10-09), and the uncommitted diff is the same 8 files (+289/−725). `NEXT_PUBLIC_POSTHOG_KEY` is still empty. `analytics.assessmentComplete()` still has 0 call sites. `webhook/route.ts:77` still has the revoke TODO. HubView and the daily page still have 0 links to the assessments. Still 0 strict 🔴 items, so the founder question was skipped again.
