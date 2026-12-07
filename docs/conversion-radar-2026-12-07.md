@@ -16,3 +16,10 @@ The ranked open list (from `docs/conversion-radar-2026-11-30.md`) is unchanged:
 5. Small carried-over items.
 
 Nothing was implemented: this run was unattended, and every open item needs a founder decision.
+
+## Recheck, later run on the same day
+
+- Last `src/` commit is still `effec33` (2026-10-09).
+- `PRO_TRIAL_DAYS = 7` is unchanged. There is still no lifetime tier and still no cancel or pause flow.
+- The founder's uncommitted `src/` work (8 files) was not touched.
+- The ranked list is unchanged and nothing was implemented.
