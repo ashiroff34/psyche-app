@@ -24,3 +24,9 @@ Rechecked this pass:
 ## Not done this pass
 
 Unattended run, so the founder could not pick a layer. No code changed.
+
+## Recheck (later run, same day)
+
+Nothing changed since the 09:08 pass. No new `src/` commits. The type-reference counts are the same (28/7/2, and 0 in
+`RetestPrompt.tsx` and `StreakFreezeShop.tsx`), the gate and onboarding call sites are still in place, and the
+uncommitted `src/` diff is still 8 files, +289/-725. The same 3 generic surfaces remain. No code changed.
