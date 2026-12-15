@@ -24,3 +24,8 @@ Rechecked this pass:
 ## Not done this pass
 
 Unattended run, so the founder could not pick a layer. No code changed.
+
+## Second pass (later 2026-12-15)
+
+Ran again with no `src/` commits since the first pass. Every count and line reference above still holds,
+and the uncommitted `src/` diff is still 8 files, +289/-725. Same 3 generic surfaces remain. No code changed.
